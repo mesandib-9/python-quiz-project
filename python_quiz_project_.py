@@ -41,6 +41,14 @@ if answer.lower() == "world wide web":
     score = score + 1
 else:
     print("Wrong!")
+# Question 4
+answer = input("4.what is the central of japan? ")
+
+if answer.lower() == "tokyo":
+    print("Correct!")
+    score = score + 1
+else:
+    print("Wrong!")
 
 # Final score
 print("\nYour score is:", score, "/ 3")
